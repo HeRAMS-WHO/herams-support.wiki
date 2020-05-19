@@ -22,9 +22,6 @@ A good issue should always include the following points
 
 ## Understanding issue labels
 
-
-
-
 <table>
     <thead>
         <tr>
@@ -90,13 +87,9 @@ A good issue should always include the following points
             <td>Added to backlog</td>
 			<td>The issue was added to the overall platform development plan and will be addressed in the near future.</td>
         </tr>
-		<tr>
-            <td>Released</td>
-			<td>Fix/new feature has been released to production</td>
-        </tr>
-		
-		
-    </tbody>
+</tbody>
+            
+   
 </table>
 
 ### Other labels
