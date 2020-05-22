@@ -71,21 +71,23 @@ A good issue should always include the following points
 			<td>Issue is related to user access or permissions</td>
         </tr>
 		 <tr>
-            <td rowspan=5>Process</td>
+            <td rowspan=6>Process</td>
             <td>Under review</td>
 			<td>Issue is being reviewed by an administrator</td>
         </tr>
-        <tr>
-            <td>fix in progress</td>
-			<td>A fix is being developed and will be implement as soon as possible (only applies to bug reports)</td>
-        </tr>
-		<tr>
-            <td>Under development</td>
-			<td>A new feature is under development and will be implement once it is ready for release (only applies to enhancements)</td>
-        </tr>
-		<tr>
+<tr>
             <td>Added to backlog</td>
 			<td>The issue was added to the overall platform development plan and will be addressed in the near future.</td>
+        </tr>
+        <tr>
+            <td>In progress</td>
+			<td>A solution addressing the issue is being developed and will be implement as soon as possible</td>
+        </tr>
+		
+		
+<tr>
+            <td>Implemented</td>
+			<td>An solution has been implemented resolving the issue.</td>
         </tr>
 </tbody>
             
